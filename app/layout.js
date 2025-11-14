@@ -19,16 +19,20 @@ export const metadata = {
     "A beautiful animated birthday website dedicated to Harsh Mehta with heartfelt wishes, photos, memories, and creative animations using Next.js, GSAP, Swiper, and Framer Motion.",
 };
 
-
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        {/* ✅ Website Icon (Favicon) */}
+        <link rel="icon" href="/logo1.jpg" sizes="any" />
+      </head>
+
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navbar/>
+        <Navbar />
         {children}
-        <Footer/>
+        <Footer />
       </body>
     </html>
   );
